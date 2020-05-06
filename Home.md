@@ -13,7 +13,7 @@
 
 如果想检测服务器是否启动，可以打开浏览器访问`http://localhost:8080/test`。如果显示Hello World!，则服务器运行正常。
 
-<img src="/home/wh/Projects/DriftingLibraryServer.wiki/Home.assets/screenshot.png" alt="screenshot" style="zoom:67%;" />
+<img src="./Home.assets/screenshot.png" alt="screenshot" style="zoom:67%;" />
 
 ### 进阶
 
